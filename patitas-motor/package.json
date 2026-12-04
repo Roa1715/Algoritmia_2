@@ -1,0 +1,26 @@
+{
+  "name": "patitas-motor",
+  "version": "1.0.0",
+  "description": "Motor de gestión clínica y recepción para la Clínica Veterinaria Patitas (estructuras de datos y recursión desde cero, sin dependencias externas).",
+  "main": "demo.js",
+  "scripts": {
+    "start": "node demo.js",
+    "demo": "node demo.js",
+    "reporte": "node src/reporte.js",
+    "simulacion": "node src/simulacion.js",
+    "test": "node pruebas/todo.js",
+    "test:nodos": "node pruebas/nodos.js",
+    "test:lista": "node pruebas/lista.js",
+    "test:cola": "node pruebas/cola.js"
+  },
+  "keywords": [
+    "estructuras-de-datos",
+    "lista-enlazada",
+    "cola",
+    "pila",
+    "recursion",
+    "patitas"
+  ],
+  "author": "Robert",
+  "license": "MIT"
+}

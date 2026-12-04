@@ -1,0 +1,21 @@
+{
+  "name": "libro-abierto-catalogo",
+  "version": "1.0.0",
+  "description": "Motor de búsqueda y ordenamiento para el catálogo unificado de la red de bibliotecas comunitarias Libro Abierto (Valle de Aburrá)",
+  "main": "src/catalogo.js",
+  "scripts": {
+    "explorar": "node src/explorar.js",
+    "catalogo": "node src/catalogo.js",
+    "laboratorio": "node src/laboratorio.js",
+    "start": "node src/catalogo.js"
+  },
+  "keywords": [
+    "algoritmia",
+    "busqueda",
+    "ordenamiento",
+    "libro-abierto",
+    "riwi"
+  ],
+  "author": "Robert - Nodo Digital",
+  "license": "ISC"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "ruta-paisa-planificador",
+  "version": "1.0.0",
+  "description": "Planificador de viajes, índice de estaciones y análisis operativo para la red Ruta Paisa (Node.js puro, sin dependencias externas).",
+  "main": "src/planificador.js",
+  "scripts": {
+    "start": "node src/planificador.js",
+    "indice": "node src/dominio/indice.js",
+    "red": "node src/dominio/red.js",
+    "listar": "node src/planificador.js --listar",
+    "criticas": "node src/planificador.js --criticas",
+    "mantenimiento": "node src/planificador.js --mantenimiento",
+    "duplicados": "node src/retos/duplicados.js",
+    "demanda": "node src/retos/demanda.js",
+    "test": "node pruebas/todo.js"
+  },
+  "keywords": [
+    "algoritmia",
+    "estructuras-de-datos",
+    "bst",
+    "grafos",
+    "bfs",
+    "dfs",
+    "ruta-paisa"
+  ],
+  "author": "Robert",
+  "license": "MIT"
+}

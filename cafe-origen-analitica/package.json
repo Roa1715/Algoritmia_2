@@ -1,0 +1,23 @@
+{
+  "name": "cafe-origen-analitica",
+  "version": "1.0.0",
+  "description": "Motor de analitica de ventas para Cafe Origen (Node.js CommonJS, cero dependencias externas)",
+  "main": "src/reporte.js",
+  "scripts": {
+    "explorar": "node src/explorar.js",
+    "verificar": "node src/verificar.js",
+    "medir": "node src/medir.js",
+    "reporte": "node src/reporte.js",
+    "reporte:100k": "node src/reporte.js 100000"
+  },
+  "keywords": [
+    "analitica",
+    "algoritmia",
+    "big-o",
+    "cafe-origen",
+    "riwi"
+  ],
+  "author": "Robert",
+  "license": "MIT",
+  "dependencies": {}
+}
